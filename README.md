@@ -75,3 +75,4 @@ No. AI Image Enlarger Pro decodes the embedded preview or the full RAW data, the
 AI Image Enlarger Pro is a standalone Windows application. Windows is a trademark of Microsoft Corporation. Camera RAW formats and codec names referenced in release notes are trademarks of their respective vendors. Model weights bundled with the installer are licensed for use within the application only.
 
 <!-- m:77dde7ce93 -->
+
